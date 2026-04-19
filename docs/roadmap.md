@@ -5,8 +5,9 @@ Phased so each step is shippable. Aim: weekend-sized chunks.
 ## Phase 0 — Skeleton & domain (this week)
 
 - [x] Architecture docs (this repo)
-- [ ] Scaffold `apps/api/` (FastAPI hello-world)
-- [ ] Move existing `pocket-ops` Next.js into `apps/web/`
+- [x] Scaffold `apps/api/` (FastAPI hello-world + `/health` + `/explain` stub)
+- [x] Dockerfile + fly.toml in `infra/`
+- [ ] Frontend stays in sibling `pocket-ops` repo (has uncommitted work — leave alone)
 - [ ] Wire `pocketops.ai` → Vercel, `api.pocketops.ai` → Fly hello-world
 - [ ] Logfire account + token plumbed through
 

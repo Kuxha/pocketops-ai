@@ -22,8 +22,8 @@ pocketops-ai/
 │   ├── deployment.md       # Hosting on pocketops.ai
 │   └── roadmap.md          # Phased build plan
 ├── apps/
-│   ├── web/                # Next.js frontend (links to ../pocket-ops for now)
-│   └── api/                # FastAPI + Pydantic AI backend
+│   └── api/                # FastAPI + Pydantic AI backend (see apps/api/README.md)
+│   # Frontend lives in sibling repo: ../pocket-ops (Next.js)
 ├── mcp-servers/
 │   ├── github-mcp/
 │   ├── aws-mcp/
