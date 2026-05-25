@@ -13,9 +13,7 @@ def test_health() -> None:
     assert body["service"] == "pocketops-api"
 
 
-def test_explain_stub() -> None:
-    r = client.post("/explain", json={"payload": "TypeError: foo"})
+def test_root() -> None:
+    r = client.get("/")
     assert r.status_code == 200
-    body = r.json()
-    assert "hypothesis" in body
-    assert "confidence" in body
+    assert r.json()["ws"] == "/ws/voice"

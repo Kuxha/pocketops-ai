@@ -7,18 +7,16 @@ packages = ["pocketops_api"]
 
 [project]
 name = "pocketops-api"
-version = "0.0.1"
-description = "PocketOps backend — FastAPI + Pydantic AI agent"
+version = "0.1.0"
+description = "PocketOps voice gateway — FastAPI WebSocket bridge to Anthropic Claude"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",
     "uvicorn[standard]>=0.32",
+    "websockets>=13.1",
     "pydantic>=2.9",
     "pydantic-settings>=2.6",
-    "pydantic-ai>=0.0.13",
-    "logfire>=2.0",
-    "httpx>=0.28",
-    "python-multipart>=0.0.20",
+    "anthropic>=0.40",
 ]
 
 [dependency-groups]
