@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PocketOps</string>
+    <string name="subtitle">Voice gateway to your local Claude.</string>
+    <string name="start_service">Start voice gateway</string>
+    <string name="stop_service">Stop voice gateway</string>
+    <string name="fgs_title">PocketOps voice gateway</string>
+    <string name="fgs_text">Connected to laptop, relaying from watch.</string>
+    <string name="fgs_channel">Voice gateway</string>
+</resources>
