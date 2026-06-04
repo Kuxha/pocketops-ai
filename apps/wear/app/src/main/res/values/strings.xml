@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PocketOps</string>
+    <string name="tap_to_talk">Tap to talk</string>
+    <string name="status_idle">Ready</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_sending">Sending…</string>
+</resources>
